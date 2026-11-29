@@ -2,6 +2,8 @@
   "games": [
     {
       "id": 1,
+      "key": "com.biframe.forestpals",
+      "version": "1.0.4",
       "title": "Forest Pals: Brain Puzzle",
       "modifiedDate": "27.11.2026",
       "coverUrl": "https://i.ibb.co/PsCCfV4H/logo-1-1.png"
